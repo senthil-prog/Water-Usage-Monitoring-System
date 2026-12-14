@@ -45,12 +45,3 @@ npm run build
 ## Documentation Index
 
 - [Architecture Overview](docs/ARCHITECTURE.md)
-- [REST API & Socket.IO Documentation](docs/API_DOCUMENTATION.md)
-- [Team Roles & Responsibilities](docs/TEAM_ROLES.md)
-- [File Ownership Manifest](docs/FILE_OWNERSHIP.md)
-- [GitHub Collaboration Workflow](docs/GITHUB_WORKFLOW.md)
-- [Installation Guide](docs/INSTALLATION.md)
-- [Render Free Web Service Deployment](docs/DEPLOYMENT_RENDER.md)
-- [Testing Guide](docs/TESTING.md)
-- [Viva Questions & Answers](docs/VIVA_QUESTIONS.md)
-- [Postman Collection](docs/AquaTrack.postman_collection.json)
